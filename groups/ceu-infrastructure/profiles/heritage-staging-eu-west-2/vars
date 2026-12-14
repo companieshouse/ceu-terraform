@@ -29,6 +29,8 @@ auto_minor_version_upgrade  = false
 # RDS Access
 rds_ingress_groups = [
   "sgr-chips-oltp-db-ec2-*"
+  "staging-chips-db",
+  "staging-chips-db-dataguard"
 ]
 
 # RDS logging
@@ -49,7 +51,7 @@ parameter_group_settings = [
       name         = "compatible"
       value        = "19.0.0"
       apply_method = "pending-reboot"
-    },      
+    },
     {
       name  = "db_file_multiblock_read_count"
       value = "64"
