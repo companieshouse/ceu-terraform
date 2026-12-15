@@ -29,8 +29,8 @@ auto_minor_version_upgrade  = false
 # RDS Access
 rds_ingress_groups = [
   "sgr-chips-oltp-db-ec2-*",
-  "staging-chips-db",
-  "staging-chips-db-dataguard"
+  "live-chips-db",
+  "live-chips-db-dataguard"
 ]
 
 # RDS logging
