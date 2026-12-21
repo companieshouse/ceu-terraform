@@ -17,7 +17,7 @@ if [[ "$${MOUNT_FINANCE_NFS_SHARE}" == "true" ]]; then
     FINANCE_GROUP=$($${GET_PARAM_COMMAND} '${FINANCE_BE_GROUP}')
     CEU_USER=$($${GET_PARAM_COMMAND} '${CEU_BE_USER}')
     groupadd -g $FINANCE_GID $FINANCE_GROUP
-    usermod -a -G $FINANCE_GID $EWF_USER
+    usermod -a -G $FINANCE_GID $CEU_USER
     mkdir -p /mnt/nfs/e5_upload > /dev/null
     $${GET_PARAM_COMMAND} '${CEU_FINANCE_MOUNT_PATH}' | base64 -d | gunzip >> /etc/fstab
 fi
